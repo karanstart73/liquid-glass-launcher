@@ -3,7 +3,7 @@
 An iOS 26-inspired **Liquid Glass** default Android launcher built with Kotlin and Jetpack Compose, featuring Apple-style **Notes**, **To-Do**, and **Reminders**.
 
 ## Download APK
-Download the latest signed release APK directly from **[GitHub Releases](../../releases/latest)**.
+Download the latest signed release APK directly: **[LiquidGlassLauncher.apk (1.1 MB)](https://github.com/karanstart73/liquid-glass-launcher/raw/main/releases/LiquidGlassLauncher.apk)**
 
 - **Package:** `com.liquidglass.launcher`
 - **Version:** `1.0.0`
