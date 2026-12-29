@@ -1,0 +1,14 @@
+# Gradle / Build
+.gradle/
+build/
+app/build/
+local.properties
+
+# Android Studio / IDE
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys (keep out of git)
+*.jks
+*.keystore
